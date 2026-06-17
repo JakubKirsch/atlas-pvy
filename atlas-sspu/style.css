@@ -1,0 +1,66 @@
+body{
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+    min-height:100vh;
+    color:white;
+}
+
+h1{
+    font-weight:700;
+}
+
+.card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+
+    background:#1e293b;
+
+    color:white;
+
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.4);
+
+}
+
+.flag{
+
+    height:180px;
+
+    object-fit:cover;
+
+}
+
+.card-body{
+
+    text-align:center;
+
+}
+
+.modal-content{
+
+    border-radius:20px;
+
+}
+
+.modal img{
+
+    width:100%;
+
+    border-radius:15px;
+
+    margin-bottom:20px;
+
+}
+
+a{
+
+    color:#38bdf8;
+
+}
